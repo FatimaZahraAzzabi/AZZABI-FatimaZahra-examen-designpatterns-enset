@@ -21,7 +21,6 @@ import net.fz.logistique.strategy.PolitiqueTarifaire;
 import net.fz.logistique.strategy.TarifExpress;
 import net.fz.logistique.strategy.TarifStandard;
 
-
 public class Main {
     public static void main(String[] args) {
         System.out.println("=== 1. INITIALISATION DES SITES & COLIS ===");
@@ -33,11 +32,11 @@ public class Main {
 
         System.out.println("\n=== 2. STRATEGY + ADAPTER + DECORATOR ===");
         ITroncon t1 = new Troncon(casa, rabat, 90.0, new TarifStandard());
-        t1 = new SuiviRenforceDecorator(t1); // +3 DH
+        t1 = new SuiviRenforceDecorator(t1);
 
         PolitiqueTarifaire politiqueAdaptee = new AncienCalculateurAdapter(new AncienCalculateurTarif());
         ITroncon t2 = new Troncon(rabat, kenitra, 45.0, politiqueAdaptee);
-        t2 = new ManutentionSpecialeDecorator(t2); // +7 DH
+        t2 = new ManutentionSpecialeDecorator(t2);
 
         Expedition exp = new Expedition("EXP-100", colis);
         TableauDeBordObserver tableauDeBord = new TableauDeBordObserver();
@@ -50,7 +49,6 @@ public class Main {
         exp.ajouterTroncon(t2);
         System.out.printf("Coût total estimé (avec Adapter + Decorators) : %.2f DH%n", exp.estimerCout());
 
-        // Changement dynamique de stratégie sur t2 vers TarifExpress
         t2.setPolitiqueTarifaire(new TarifExpress());
         System.out.printf("Nouveau coût total estimé (t2 passé en Express) : %.2f DH%n", exp.estimerCout());
 
