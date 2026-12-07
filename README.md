@@ -54,7 +54,4 @@ Le code source est organisé sous le package racine `net.fz.logistique` :
 
 ---
 
-## Compilation, tests et exécution
-
-### Compiler et exécuter les tests unitaires
 
