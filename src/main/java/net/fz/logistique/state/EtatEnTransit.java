@@ -1,7 +1,7 @@
 package net.fz.logistique.state;
 
 import net.fz.logistique.model.Expedition;
-import net.fz.logistique.model.ITroncon;
+import net.fz.logistique.decorator.ITroncon;
 
 public class EtatEnTransit implements EtatExpedition {
     @Override public String getNomEtat() { return "En transit"; }

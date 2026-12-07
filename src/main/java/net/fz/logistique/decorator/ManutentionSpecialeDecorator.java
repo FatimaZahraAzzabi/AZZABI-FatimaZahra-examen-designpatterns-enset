@@ -1,6 +1,6 @@
 package net.fz.logistique.decorator;
 
-import net.fz.logistique.model.ITroncon;
+import net.fz.logistique.decorator.ITroncon;
 
 public class ManutentionSpecialeDecorator extends OptionTronconDecorator {
     private static final double SUPPLEMENT = 7.0;

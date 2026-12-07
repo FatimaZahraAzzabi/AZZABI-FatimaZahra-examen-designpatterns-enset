@@ -1,5 +1,6 @@
-package net.fz.logistique.model;
+package net.fz.logistique.decorator;
 
+import net.fz.logistique.model.Site;
 import net.fz.logistique.strategy.PolitiqueTarifaire;
 
 public interface ITroncon {

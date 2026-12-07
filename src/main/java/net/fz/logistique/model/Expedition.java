@@ -6,6 +6,7 @@ import net.fz.logistique.state.EtatPreparation;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import net.fz.logistique.decorator.ITroncon;
 
 public class Expedition {
     private final String code;

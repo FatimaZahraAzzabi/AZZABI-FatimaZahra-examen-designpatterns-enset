@@ -23,7 +23,8 @@ public class Site {
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
-        if (!(o instanceof Site site)) return false;
+        if (!(o instanceof Site)) return false;
+        Site site = (Site) o;
         return Objects.equals(code, site.code);
     }
 
