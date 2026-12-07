@@ -1,8 +1,8 @@
 package net.fz.logistique.model;
 
-import ma.enset.logistique.observer.ObservateurExpedition;
-import ma.enset.logistique.state.EtatExpedition;
-import ma.enset.logistique.state.EtatPreparation;
+import net.fz.logistique.observer.ObservateurExpedition;
+import net.fz.logistique.state.EtatExpedition;
+import net.fz.logistique.state.EtatPreparation;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
